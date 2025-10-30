@@ -1,0 +1,25 @@
+# Binaires Go
+bin/
+cherry-picker
+*.exe
+
+# Dépendances Go
+vendor/
+go.sum
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated scripts
+cherry_pick_*.sh
