@@ -20,8 +20,12 @@ Modern interactive command-line interface to easily search and manage your GitLa
  ╚═════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝
 ```
 
+> [!IMPORTANT]
+> **GitLab Only** - This tool is designed exclusively for GitLab repositories using the GitLab API. It does not support GitHub, Bitbucket, or other Git platforms.
+
 ## ✨ Features
 
+- 🦊 **GitLab API integration** - Direct integration with GitLab REST API
 - 🎯 **Ticket search** - Automatically finds all associated commits
 - 📋 **Modern interface** - Elegant TUI with adaptive colors
 - 🔄 **Flexible sorting** - Chronological or grouped by ticket
@@ -29,6 +33,15 @@ Modern interactive command-line interface to easily search and manage your GitLa
 - ⚡ **Performance** - Fast and lightweight (single binary)
 - 🔒 **Secure** - Local configuration in `.env`
 - 🌍 **Multi-platform** - Linux, macOS, Windows
+
+## 📋 Prerequisites
+
+Before using Cherry Cherry, you need:
+
+1. **GitLab Account** - Access to a GitLab instance (gitlab.com or self-hosted)
+2. **GitLab Personal Access Token** - With `read_api` and `read_repository` permissions
+3. **Project Access** - Read access to the GitLab project you want to work with
+4. **Go** (for building from source) - Version 1.19 or higher
 
 ## 🚀 Quick installation (3 seconds)
 
