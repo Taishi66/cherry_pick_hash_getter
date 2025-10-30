@@ -248,7 +248,7 @@ func initialModel() model {
 	setupInputs[1].EchoCharacter = '•'
 
 	setupInputs[2] = textinput.New()
-	setupInputs[2].Placeholder = "371 ou davidson/eos-2022/front"
+	setupInputs[2].Placeholder = "371 ou capgemini/project/frontend"
 	setupInputs[2].CharLimit = 200
 	setupInputs[2].Width = 50
 	setupInputs[2].SetValue(projectID)
@@ -331,7 +331,7 @@ func getEnv(key, defaultValue string) string {
 }
 
 // encodeProjectID encode le project ID pour l'utiliser dans l'URL
-// Accepte soit un ID numérique (371) soit un chemin (davidson/eos-2022/front)
+// Accepte soit un ID numérique (371) soit un chemin (capgemini/project/frontend)
 func encodeProjectID(projectID string) string {
 	// Si c'est un chemin (contient /), on URL-encode TOUT y compris les /
 	if strings.Contains(projectID, "/") {

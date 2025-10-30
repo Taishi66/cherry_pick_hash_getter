@@ -10,7 +10,7 @@ Le fichier `.env` parent utilise le **format bash** avec `export` :
 
 ```bash
 export GITLAB_TOKEN="glpat-xxxxxxxxxxxx"
-export GITLAB_URL="https://git-twister.davidson-idf.fr"
+export GITLAB_URL="https://gitlab.capgemini.com"
 export PROJECT_ID="371"
 ```
 
@@ -18,7 +18,7 @@ La bibliothèque `godotenv` ne gère **pas** ce format. Elle attend :
 
 ```bash
 GITLAB_TOKEN=glpat-xxxxxxxxxxxx
-GITLAB_URL=https://git-twister.davidson-idf.fr
+GITLAB_URL=https://gitlab.capgemini.com
 PROJECT_ID=371
 ```
 
@@ -87,8 +87,8 @@ GITLAB_TOKEN=glpat-xxx
 Le token fonctionne bien avec `curl` :
 
 ```bash
-curl -H "PRIVATE-TOKEN: glpat-fkfIgeWTHOWE22s8UTLq_W86MQp1OjZiCA.01.0y1r2k52f" \
-  "https://git-twister.davidson-idf.fr/api/v4/projects/371"
+curl -H "PRIVATE-TOKEN: glpat-xxxxxxxxxxxx" \
+  "https://gitlab.capgemini.com/api/v4/projects/371"
 ```
 
 Retourne bien les infos du projet → **Token valide** ✅

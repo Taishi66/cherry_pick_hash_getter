@@ -66,7 +66,7 @@ Dans l'écran de configuration (si tu as déjà une config) :
 
 Tu peux maintenant utiliser :
 - **ID numérique** : `371`
-- **Chemin complet** : `davidson/eos-2022/front`
+- **Chemin complet** : `capgemini/project/frontend`
 
 Les deux fonctionnent de la même manière !
 
@@ -84,7 +84,7 @@ Les deux fonctionnent de la même manière !
 
 ### ✅ Gestion des projets
 - [x] ID numérique (`371`)
-- [x] Chemin complet (`davidson/eos-2022/front`)
+- [x] Chemin complet (`capgemini/project/frontend`)
 - [x] URL-encoding automatique
 - [x] Validation existence du projet
 

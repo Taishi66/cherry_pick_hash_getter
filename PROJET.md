@@ -14,14 +14,14 @@ Le plus simple et intuitif !
 
 **Exemple** :
 ```
-URL: https://git-twister.davidson-idf.fr/davidson/eos-2022/front
-Chemin: davidson/eos-2022/front
+URL: https://gitlab.capgemini.com/capgemini/project/frontend
+Chemin: capgemini/project/frontend
 ```
 
 ### Dans l'app
 
 ```
-Projet (ID ou chemin): davidson/eos-2022/front
+Projet (ID ou chemin): capgemini/project/frontend
 ```
 
 C'est **simple à retenir** et **lisible** ! 👍
@@ -45,15 +45,15 @@ Projet (ID ou chemin): 371
 ### Avec chemin (format lisible)
 ```bash
 # .env
-GITLAB_URL=https://git-twister.davidson-idf.fr
+GITLAB_URL=https://gitlab.capgemini.com
 GITLAB_TOKEN=glpat-xxxxxxxxxxxx
-PROJECT_ID=davidson/eos-2022/front
+PROJECT_ID=capgemini/project/frontend
 ```
 
 ### Avec ID (format numérique)
 ```bash
 # .env
-GITLAB_URL=https://git-twister.davidson-idf.fr
+GITLAB_URL=https://gitlab.capgemini.com
 GITLAB_TOKEN=glpat-xxxxxxxxxxxx
 PROJECT_ID=371
 ```
@@ -99,19 +99,19 @@ groupe/app (dev)              → groupe/app%20%28dev%29
 
 ### Projet Front
 ```
-Chemin: davidson/eos-2022/front
+Chemin: capgemini/project/frontend
 ID:     371
 ```
 
 ### Projet Back
 ```
-Chemin: davidson/eos-2022/back
+Chemin: capgemini/project/backend
 ID:     372  (à vérifier)
 ```
 
 ### Projet API
 ```
-Chemin: davidson/eos-2022/api
+Chemin: capgemini/project/api
 ID:     373  (à vérifier)
 ```
 

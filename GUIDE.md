@@ -18,7 +18,7 @@ Configurez vos credentials GitLab
 
 ┌─────────────────────────────────────────────┐
 │ URL GitLab:                                 │
-│ https://git-twister.davidson-idf.fr        │
+│ https://gitlab.capgemini.com        │
 │                                             │
 │ Token d'accès:                              │
 │ ••••••••••••••••••••••••••••               │
@@ -33,8 +33,8 @@ Configurez vos credentials GitLab
 ```
 
 **Remplis les champs** :
-- **URL GitLab** : `https://git-twister.davidson-idf.fr`
-- **Token** : `glpat-fkfIgeWTHOWE22s8UTLq_W86MQp1OjZiCA.01.0y1r2k52f` (ton token existant)
+- **URL GitLab** : `https://gitlab.capgemini.com`
+- **Token** : `glpat-xxxxxxxxxxxx` (ton token existant)
 - **ID du projet** : `371`
 
 **Navigation** :
@@ -189,8 +189,8 @@ Appuie sur `M` pour retourner au menu et ajouter un autre ticket !
 # Configuration GitLab Cherry Picker
 # Généré automatiquement le 2025-10-30 08:45:12
 
-GITLAB_URL=https://git-twister.davidson-idf.fr
-GITLAB_TOKEN=glpat-fkfIgeWTHOWE22s8UTLq_W86MQp1OjZiCA.01.0y1r2k52f
+GITLAB_URL=https://gitlab.capgemini.com
+GITLAB_TOKEN=glpat-xxxxxxxxxxxx
 PROJECT_ID=371
 ```
 

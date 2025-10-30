@@ -182,7 +182,7 @@ alias cc-prod='cd ~/prod && cherry-cherry'
 alias cc-dev='cd ~/dev && cherry-cherry'
 
 # Avec projet précis
-alias cc-front='GITLAB_PROJECT=davidson/eos-2022/front cherry-cherry'
+alias cc-front='GITLAB_PROJECT=capgemini/project/frontend cherry-cherry'
 ```
 
 ### Fonction bash avancée
