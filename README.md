@@ -1,8 +1,8 @@
 # 🍒 Cherry Cherry
 
-> **Assistant TUI professionnel pour cherry-picker vos commits GitLab**
+> **Professional TUI assistant for cherry-picking your GitLab commits**
 
-Interface interactive moderne en ligne de commande pour rechercher et gérer facilement vos cherry-picks GitLab.
+Modern interactive command-line interface to easily search and manage your GitLab cherry-picks.
 
 ```
  ██████╗██╗  ██╗███████╗██████╗ ██████╗ ██╗   ██╗
@@ -20,19 +20,19 @@ Interface interactive moderne en ligne de commande pour rechercher et gérer fac
  ╚═════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝
 ```
 
-## ✨ Fonctionnalités
+## ✨ Features
 
-- 🎯 **Recherche par ticket** - Trouve automatiquement tous les commits associés
-- 📋 **Interface moderne** - TUI élégante avec couleurs adaptatives
-- 🔄 **Tri flexible** - Chronologique ou regroupé par ticket
-- 💎 **Design professionnel** - Compatible tous terminaux (clair/foncé)
-- ⚡ **Performance** - Rapide et léger (binaire unique)
-- 🔒 **Sécurisé** - Configuration locale dans `.env`
-- 🌍 **Multi-plateforme** - Linux, macOS, Windows
+- 🎯 **Ticket search** - Automatically finds all associated commits
+- 📋 **Modern interface** - Elegant TUI with adaptive colors
+- 🔄 **Flexible sorting** - Chronological or grouped by ticket
+- 💎 **Professional design** - Compatible with all terminals (light/dark)
+- ⚡ **Performance** - Fast and lightweight (single binary)
+- 🔒 **Secure** - Local configuration in `.env`
+- 🌍 **Multi-platform** - Linux, macOS, Windows
 
-## 🚀 Installation rapide (3 secondes)
+## 🚀 Quick installation (3 seconds)
 
-### Installation automatique (recommandé)
+### Automatic installation (recommended)
 
 ```bash
 git clone <repository>
@@ -40,60 +40,60 @@ cd cherry-picker-gui
 ./install.sh
 ```
 
-Le script va :
-- ✅ Vérifier les dépendances (Go)
-- ✅ Compiler l'application
-- ✅ Installer dans `/usr/local/bin/cherry-cherry`
-- ✅ Proposer de créer des alias (`cc`, `cherry`)
-- ✅ Lancer la configuration
+The script will:
+- ✅ Check dependencies (Go)
+- ✅ Compile the application
+- ✅ Install to `/usr/local/bin/cherry-cherry`
+- ✅ Offer to create aliases (`cc`, `cherry`)
+- ✅ Launch the configuration
 
-**Après installation, lancez depuis n'importe où:**
+**After installation, launch from anywhere:**
 
 ```bash
-cherry           # Alias recommandé (si configuré)
-cherry-cherry    # Commande complète
-cc               # Alias alternatif (si configuré)
+cherry           # Recommended alias (if configured)
+cherry-cherry    # Full command
+cc               # Alternative alias (if configured)
 ```
 
-### Installation manuelle
+### Manual installation
 
 ```bash
-# Méthode 1: Avec Makefile (recommandé)
+# Method 1: With Makefile (recommended)
 make install
 
-# Méthode 2: Sans installation globale
+# Method 2: Without global installation
 make build
 ./bin/cherry-picker
 
-# Méthode 3: Compiler manuellement
+# Method 3: Manual compilation
 go build -o cherry-cherry .
 ./cherry-cherry
 ```
 
-### Créer les alias manuellement
+### Create aliases manually
 
-Ajoutez à votre `~/.bashrc` ou `~/.zshrc`:
+Add to your `~/.bashrc` or `~/.zshrc`:
 
 ```bash
 alias cherry='cherry-cherry'
 alias cc='cherry-cherry'
 ```
 
-Puis rechargez:
+Then reload:
 ```bash
-source ~/.bashrc   # ou ~/.zshrc
+source ~/.bashrc   # or ~/.zshrc
 ```
 
 ## Configuration
 
-Créez un fichier `.env` avec vos credentials GitLab:
+Create a `.env` file with your GitLab credentials:
 
 ```bash
 cp .env.example .env
-# Éditez .env avec vos valeurs
+# Edit .env with your values
 ```
 
-Variables requises:
+Required variables:
 
 ```bash
 GITLAB_URL=https://gitlab.com
@@ -101,64 +101,64 @@ GITLAB_TOKEN=glpat-xxxxxxxxxxxx
 PROJECT_ID=12345
 ```
 
-Le programme charge automatiquement:
-1. Le fichier `../.env` (dossier parent)
-2. Le fichier `.env` (dossier local, prioritaire)
+The program automatically loads:
+1. The `../.env` file (parent directory)
+2. The `.env` file (local directory, takes priority)
 
-### Obtenir un token GitLab
+### Get a GitLab token
 
 1. GitLab → Settings → Access Tokens
-2. Créer un token avec les permissions:
+2. Create a token with permissions:
    - `read_api`
    - `read_repository`
-3. Copier le token dans `.env`
+3. Copy the token to `.env`
 
-## Utilisation
+## Usage
 
-### Workflow complet
+### Complete workflow
 
 ```bash
-# 1. Lancer l'application
+# 1. Launch the application
 make run
 
-# 2. Saisir le numéro de ticket
-# Ex: 1234 ou PROJ-1234
+# 2. Enter the ticket number
+# Ex: 1234 or PROJ-1234
 
-# 3. L'app recherche les commits automatiquement
+# 3. The app searches commits automatically
 
-# 4. Sélectionner les commits avec ↑↓ et Espace
+# 4. Select commits with ↑↓ and Space
 
-# 5. Appuyer sur Entrée pour cherry-pick
+# 5. Press Enter to cherry-pick
 
-# 6. Voir les résultats en temps réel
+# 6. See results in real-time
 ```
 
-### Raccourcis clavier
+### Keyboard shortcuts
 
-#### Écran de saisie
-- `Entrée` : Lancer la recherche
-- `Q` ou `Ctrl+C` : Quitter
+#### Input screen
+- `Enter` : Start search
+- `Q` or `Ctrl+C` : Quit
 
-#### Écran de sélection
-- `↑/↓` ou `K/J` : Naviguer
-- `Espace` : Sélectionner/désélectionner
-- `A` : Tout sélectionner/désélectionner
-- `Entrée` : Lancer le cherry-pick
-- `Q` ou `Ctrl+C` : Quitter
+#### Selection screen
+- `↑/↓` or `K/J` : Navigate
+- `Space` : Select/deselect
+- `A` : Select/deselect all
+- `Enter` : Start cherry-pick
+- `Q` or `Ctrl+C` : Quit
 
-#### Écran de résultats
-- `R` : Nouveau cherry-pick
-- `Q` ou `Ctrl+C` : Quitter
+#### Results screen
+- `R` : New cherry-pick
+- `Q` or `Ctrl+C` : Quit
 
-## Compilation avancée
+## Advanced compilation
 
-### Compilation multi-plateforme
+### Multi-platform compilation
 
 ```bash
-# Compiler pour Linux, macOS, Windows
+# Compile for Linux, macOS, Windows
 make build-all
 
-# Binaires générés dans bin/
+# Binaries generated in bin/
 # - cherry-picker-linux-amd64
 # - cherry-picker-linux-arm64
 # - cherry-picker-darwin-amd64 (macOS Intel)
@@ -166,75 +166,75 @@ make build-all
 # - cherry-picker-windows-amd64.exe
 ```
 
-### Optimisation de taille
+### Size optimization
 
 ```bash
-# Le Makefile utilise déjà -ldflags="-s -w" pour réduire la taille
-# Pour aller plus loin avec UPX:
+# The Makefile already uses -ldflags="-s -w" to reduce size
+# To go further with UPX:
 upx --best --lzma bin/cherry-picker
 ```
 
-### Compilation manuelle
+### Manual compilation
 
 ```bash
-# Installation des dépendances
+# Install dependencies
 go mod download
 go mod tidy
 
-# Compilation simple
+# Simple compilation
 go build -o cherry-picker .
 
-# Compilation optimisée
+# Optimized compilation
 go build -o cherry-picker -ldflags="-s -w" .
 ```
 
-## Structure du projet
+## Project structure
 
 ```
 cherry-picker-gui/
-├── main.go           # Code source principal
-├── go.mod            # Dépendances Go
-├── Makefile          # Commandes de build
-├── .env.example      # Template de configuration
-├── .gitignore        # Fichiers ignorés
-└── README.md         # Cette documentation
+├── main.go           # Main source code
+├── go.mod            # Go dependencies
+├── Makefile          # Build commands
+├── .env.example      # Configuration template
+├── .gitignore        # Ignored files
+└── README.md         # This documentation
 ```
 
-## Dépendances Go
+## Go dependencies
 
-- **github.com/charmbracelet/bubbletea** - Framework TUI moderne
-- **github.com/charmbracelet/lipgloss** - Styles et couleurs
-- **github.com/charmbracelet/bubbles** - Composants UI réutilisables
-- **github.com/joho/godotenv** - Chargement des .env
+- **github.com/charmbracelet/bubbletea** - Modern TUI framework
+- **github.com/charmbracelet/lipgloss** - Styles and colors
+- **github.com/charmbracelet/bubbles** - Reusable UI components
+- **github.com/joho/godotenv** - Load .env files
 
-## Comparaison avec le script bash
+## Comparison with bash script
 
-| Aspect | Script Bash | TUI Go |
+| Aspect | Bash Script | Go TUI |
 |--------|-------------|--------|
-| Performance | Lent (curl, parsing) | Ultra rapide |
-| Interface | Ligne de commande | TUI moderne et interactive |
-| Sélection | Tout ou rien | Sélection individuelle |
-| Affichage temps réel | Non | Oui |
-| Navigation | Non | Oui (↑↓) |
-| Portabilité | dépend de curl, jq | Binaire autonome |
-| Expérience | Basique | Fluide et agréable |
-| Taille | ~6KB script | ~8-10MB binaire (compressé ~3MB) |
+| Performance | Slow (curl, parsing) | Ultra fast |
+| Interface | Command line | Modern interactive TUI |
+| Selection | All or nothing | Individual selection |
+| Real-time display | No | Yes |
+| Navigation | No | Yes (↑↓) |
+| Portability | Depends on curl, jq | Standalone binary |
+| Experience | Basic | Smooth and pleasant |
+| Size | ~6KB script | ~8-10MB binary (compressed ~3MB) |
 
-## Commandes Makefile
+## Makefile commands
 
 ```bash
-make build      # Compile l'application
-make run        # Compile et lance
-make install    # Installation globale (sudo)
-make deps       # Installe les dépendances
-make clean      # Nettoie les fichiers compilés
-make build-all  # Compile pour toutes les plateformes
-make help       # Affiche l'aide
+make build      # Compile the application
+make run        # Compile and launch
+make install    # Global installation (sudo)
+make deps       # Install dependencies
+make clean      # Clean compiled files
+make build-all  # Compile for all platforms
+make help       # Show help
 ```
 
-## Résolution des problèmes
+## Troubleshooting
 
-### Go non installé
+### Go not installed
 
 ```bash
 # Ubuntu/Debian
@@ -247,44 +247,44 @@ brew install go
 sudo pacman -S go
 ```
 
-### Erreur "GITLAB_TOKEN non défini"
+### Error "GITLAB_TOKEN not defined"
 
-Vérifiez:
-- Le fichier `.env` existe et contient le token
-- Le token est valide
-- Les permissions du token incluent `read_api` et `read_repository`
+Check:
+- The `.env` file exists and contains the token
+- The token is valid
+- Token permissions include `read_api` and `read_repository`
 
-### Erreur de compilation
+### Compilation error
 
 ```bash
-# Nettoyer et réinstaller les dépendances
+# Clean and reinstall dependencies
 make clean
 make deps
 make build
 ```
 
-### Conflit lors du cherry-pick
+### Conflict during cherry-pick
 
-L'application s'arrête pour vous laisser résoudre:
+The application stops to let you resolve:
 
 ```bash
-# Voir le statut
+# See status
 git status
 
-# Résoudre les conflits, puis
+# Resolve conflicts, then
 git add .
 git cherry-pick --continue
 
-# Ou abandonner
+# Or abort
 git cherry-pick --abort
 ```
 
-## Développement
+## Development
 
-### Lancer en mode développement
+### Launch in development mode
 
 ```bash
-# Avec rechargement automatique (nécessite air)
+# With auto-reload (requires air)
 go install github.com/cosmtrek/air@latest
 air
 ```
@@ -292,39 +292,39 @@ air
 ### Tests
 
 ```bash
-# Exécuter les tests (si ajoutés)
+# Run tests (if added)
 go test ./...
 
-# Avec couverture
+# With coverage
 go test -cover ./...
 ```
 
-### Contribuer
+### Contributing
 
-1. Fork le projet
-2. Créer une branche (`git checkout -b feature/nouvelle-fonctionnalite`)
-3. Commit vos changements
-4. Push vers la branche
-5. Ouvrir une Pull Request
+1. Fork the project
+2. Create a branch (`git checkout -b feature/new-feature`)
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
 
 ## Technologies
 
-- **Go** - Langage performant et concurrent
-- **Bubbletea** - Framework TUI moderne (architecture Elm)
-- **Lipgloss** - Styles inline élégants
-- **Bubbles** - Composants UI (input, viewport, spinner)
-- **GitLab API** - Récupération des commits
+- **Go** - Performant and concurrent language
+- **Bubbletea** - Modern TUI framework (Elm architecture)
+- **Lipgloss** - Elegant inline styles
+- **Bubbles** - UI components (input, viewport, spinner)
+- **GitLab API** - Fetch commits
 
-## Ressources
+## Resources
 
-- [Bubbletea](https://github.com/charmbracelet/bubbletea) - Framework TUI
+- [Bubbletea](https://github.com/charmbracelet/bubbletea) - TUI Framework
 - [Lipgloss](https://github.com/charmbracelet/lipgloss) - Styles
-- [GitLab API](https://docs.gitlab.com/ee/api/) - Documentation API
+- [GitLab API](https://docs.gitlab.com/ee/api/) - API Documentation
 
-## Licence
+## License
 
-Basé sur le script bash original `get_ticket_commits.sh`.
+Based on the original bash script `get_ticket_commits.sh`.
 
 ---
 
-Fait avec ❤️ en Go + Bubbletea
+Made with ❤️ in Go + Bubbletea
